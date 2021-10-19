@@ -1,5 +1,6 @@
 ## Application Overview
-This project is a websit project which is implemented in PHP. It has implemented all the functions of a real Course Management System. The file "localhost.sql" is my database, before uploading the website to server, you should import the file into your database. If you want to run this software on your personal device, you need to change the database setting to your xampp's setting.
+The University of DoWell in Wonderland (UDW) has started to build a Course Management System including a new tutorial allocation system. To increase the efficiency and the effectiveness of the enrolment process, the University has decided to develop a website where the students, tutors and lecturers can use.
+
 ### [See Code](https://github.com/jxcharlie1991/CourseManagementSystem)
 
 ## Application Introduction Video
